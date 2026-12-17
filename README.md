@@ -122,18 +122,7 @@ Personal notes and study material covering AWS cloud concepts.
 
 > **Currently focusing on:** improving the reproducibility, security and automation of my cloud-native projects.
 
-## 📈 GitHub activity
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Kjacob10&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kjacob10&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=Kjacob10&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kjacob10&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph" />
-
-</div>
 
 ---
 
