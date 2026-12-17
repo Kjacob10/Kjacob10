@@ -1,16 +1,153 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Kjacob10/Kjacob10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07152D,50:0C4A6E,100:0F766E&height=150&section=header&text=KEVIN%20JACOB&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" alt="Kevin Jacob banner" />
 
-Here are some ideas to get you started:
+### `Cloud & DevOps Engineer` · `Infrastructure Automation` · `Cloud Native`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2900&pause=950&color=2DD4BF&center=true&vCenter=true&width=820&lines=Automating+infrastructure+with+Terraform+and+Ansible;Building+CI%2FCD+pipelines+and+GitOps+workflows;Shipping+containerized+apps+with+Docker+and+Kubernetes;Making+systems+observable+with+Prometheus+and+Grafana" alt="Animated DevOps introduction" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kjacob10)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kevinjacoboffical@gmail.com)
+
+</div>
+
+---
+
+## `~/about-me`
+
+```yaml
+name: Kevin Jacob
+focus: Cloud Engineering | DevOps | Platform Automation
+location: Pune, India
+education: B.Tech in Information Technology — PCCOE
+experience:
+  - Cloud Operations Intern @ Syngenta (Aug 2024 - Jan 2025)
+cloud: [AWS, Azure, GCP]
+building_with: [Terraform, Docker, Kubernetes, GitHub Actions, GitLab CI/CD]
+interests: [GitOps, Observability, Infrastructure as Code, MLOps]
+philosophy: "Automate the repeatable. Observe the critical. Keep shipping."
+```
+
+## ☁️ what I work on
+
+- **Infrastructure as Code:** provisioning and managing cloud infrastructure with Terraform.
+- **Delivery automation:** building CI/CD workflows with Jenkins, GitHub Actions and GitLab CI/CD.
+- **Cloud-native operations:** Docker, Kubernetes, Helm and Argo CD for container delivery and GitOps.
+- **Monitoring & reliability:** Prometheus, Grafana and cloud-native monitoring tools.
+- **Scripting:** Python, Go and Bash for automation and operational tooling.
+
+## 💼 experience
+
+**Cloud Operations Intern — Syngenta**  
+*Aug 2024 – Jan 2025 | Pune, India*
+
+- Worked with **Terraform-based cloud infrastructure automation**.
+- Supported **monitoring and incident management** workflows.
+- Automated deployment workflows using **GitLab CI/CD**.
+
+## 🛠️ tech stack
+
+**Cloud Platforms**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+**Containers & Orchestration**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white) ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+
+**Infrastructure & Automation**
+
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+**CI/CD & Code Quality**
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+
+**Observability**
+
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazoncloudwatch&logoColor=white)
+
+**Programming & Development**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+---
+
+## 🚀 selected projects
+
+<table>
+<tr><td width="50%" valign="top">
+
+### 🫁 [LungCare AI](https://github.com/Kjacob10/Lungcare-AI)
+
+**Respiratory sound classification application**
+
+Full-stack research prototype combining a React interface, Node.js backend and TensorFlow/Flask inference for classifying respiratory sounds.
+
+`Python` `TensorFlow` `React` `Node.js` `MongoDB`
+
+</td><td width="50%" valign="top">
+
+### ☁️ [AWS 2-Tier Architecture](https://github.com/Kjacob10/2-tier-architecture)
+
+**AWS infrastructure architecture project**
+
+Exploration of multi-tier design and foundational cloud architecture patterns.
+
+`AWS` `Architecture` `Cloud`
+
+</td></tr>
+<tr><td width="50%" valign="top">
+
+### 🔁 [Jenkins Test](https://github.com/Kjacob10/Jenkins_Test)
+
+**CI experimentation repository**
+
+Hands-on repository for exploring Jenkins pipeline and automation workflows.
+
+`Jenkins` `CI/CD`
+
+</td><td width="50%" valign="top">
+
+### 📖 [AWS Cloud Practitioner Notes](https://github.com/Kjacob10/AWS-Certified-Cloud-Practitioner-Notes)
+
+**Cloud fundamentals reference**
+
+Personal notes and study material covering AWS cloud concepts.
+
+`AWS` `Cloud Fundamentals`
+
+</td></tr>
+</table>
+
+> **Currently focusing on:** improving the reproducibility, security and automation of my cloud-native projects.
+
+## 📈 GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Kjacob10&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kjacob10&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=Kjacob10&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kjacob10&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+```bash
+$ terraform plan    # review the change
+$ terraform apply   # automate the infrastructure
+$ kubectl get pods  # verify the workload
+$ git push          # keep shipping
+```
+
+**Build it. Automate it. Observe it. Improve it.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07152D,50:0C4A6E,100:0F766E&height=100&section=footer" alt="Footer wave" />
+
+</div>
