@@ -2,10 +2,13 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07152D,50:0C4A6E,100:0F766E&height=150&section=header&text=KEVIN%20JACOB&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" alt="Kevin Jacob banner" />
 
-### `Cloud & DevOps Engineer` · `Infrastructure Automation` · `Cloud Native`
+### Associate Software Engineer @ Efficieno AI
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2900&pause=950&color=2DD4BF&center=true&vCenter=true&width=820&lines=Automating+infrastructure+with+Terraform+and+Ansible;Building+CI%2FCD+pipelines+and+GitOps+workflows;Shipping+containerized+apps+with+Docker+and+Kubernetes;Making+systems+observable+with+Prometheus+and+Grafana" alt="Animated DevOps introduction" />
+`Cloud & DevOps` · `AWS Certified` · `IEEE Published Researcher`
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2900&pause=950&color=2DD4BF&center=true&vCenter=true&width=820&lines=Associate%20Software%20Engineer%20%40%20Efficieno%20AI;AWS%20Certified%20Cloud%20Practitioner;Cloud%20Infrastructure%20%7C%20DevOps%20%7C%20GitOps;IEEE%20Published%20Researcher%20%7C%20Applied%20AI" alt="Animated DevOps introduction" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevinjacob10)
 [![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kjacob10)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kevinjacoboffical@gmail.com)
 
@@ -17,10 +20,15 @@
 
 ```yaml
 name: Kevin Jacob
+role: Associate Software Engineer
+company: Efficieno AI
 focus: Cloud Engineering | DevOps | Platform Automation
 location: Pune, India
-education: B.Tech in Information Technology — PCCOE
+education: B.Tech in Information Technology — PCCOE (2021–2025)
+certification: AWS Certified Cloud Practitioner
+research: IEEE published author
 experience:
+  - Associate Software Engineer @ Efficieno AI (Present)
   - Cloud Operations Intern @ Syngenta (Aug 2024 - Jan 2025)
 cloud: [AWS, Azure, GCP]
 building_with: [Terraform, Docker, Kubernetes, GitHub Actions, GitLab CI/CD]
@@ -38,12 +46,39 @@ philosophy: "Automate the repeatable. Observe the critical. Keep shipping."
 
 ## 💼 experience
 
+**Associate Software Engineer — Efficieno AI**  
+*Current role | Pune, India*
+
 **Cloud Operations Intern — Syngenta**  
 *Aug 2024 – Jan 2025 | Pune, India*
 
 - Worked with **Terraform-based cloud infrastructure automation**.
 - Supported **monitoring and incident management** workflows.
 - Automated deployment workflows using **GitLab CI/CD**.
+
+## 🏅 certifications & credentials
+
+| Credential | Issuer | Date |
+|---|---|---|
+| **AWS Certified Cloud Practitioner** | Amazon Web Services | Mar 2026 – Mar 2029 |
+| AWS Academy Graduate — Cloud Architecting | AWS Academy | Feb 2024 |
+| AWS Academy Graduate — Cloud Foundations | AWS Academy | Jan 2024 |
+
+![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+
+## 📚 research & publications
+
+**[Classification of Lung Diseases from Respiratory Acoustic Sounds](https://lnkd.in/gPmtrqy3)**  
+*IEEE · December 15, 2025*
+
+Co-authored research exploring respiratory audio classification with deep learning, including hybrid CNN-BiLSTM and CNN-BiGRU architectures and acoustic feature extraction.
+
+Presented LungCare AI at KSHITIJ 2025, PCCOE Pune.
+
+## 🎓 education
+
+**B.Tech — Information Technology**  
+Pimpri Chinchwad College of Engineering (PCCOE), Pune · 2021–2025
 
 ## 🛠️ tech stack
 
@@ -82,9 +117,9 @@ philosophy: "Automate the repeatable. Observe the critical. Keep shipping."
 
 **Respiratory sound classification application**
 
-Full-stack research prototype combining a React interface, Node.js backend and TensorFlow/Flask inference for classifying respiratory sounds.
+Full-stack research prototype for respiratory audio classification, combining React, Node.js and TensorFlow/Flask. Explored hybrid CNN-BiLSTM and CNN-BiGRU models; related research published by IEEE in 2025.
 
-`Python` `TensorFlow` `React` `Node.js` `MongoDB`
+`Python` `TensorFlow` `Librosa` `React` `Node.js` `MongoDB`
 
 </td><td width="50%" valign="top">
 
